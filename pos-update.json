@@ -1,10 +1,11 @@
 {
-  "version": "2.6.40",
-  "url": "https://github.com/Aziz898/scale-factory-desk/releases/download/pos-v2.6.40/ScalePos2-Setup.zip",
-  "sha256": "bbef11b11d78a23c7f33730e3e8e2a2816298cac4776ed77cd2f4fec0a847aef",
-  "size": 134772100,
+  "version": "2.6.41",
+  "url": "https://github.com/Aziz898/scale-factory-desk/releases/download/pos-v2.6.41/ScalePos2-Setup.zip",
+  "sha256": "9cf3ef4f1a709686da2852c2ef5e992a62a74b4bab0413e01fb8fa9585d5279b",
+  "size": 131528451,
   "manualUpdate": true,
   "fullUrl": "https://github.com/Aziz898/scale-factory-desk/releases/download/pos-v2.6.40/ScalePos2-Full-Setup.zip",
   "fullSha256": "74e1dad9e4864e5addb7c0afe84b6feec8a21fc36d93dadecd20cf8508356eb4",
-  "fullSize": 162020727
+  "fullSize": 162020727,
+  "fullVersion": "2.6.40"
 }
